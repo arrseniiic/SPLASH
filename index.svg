@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <foreignObject width="100%" height="100%">
+    <html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>SPLASH</title>
+        <style>html,body{margin:0;height:100%;overflow:hidden}</style>
+      </head>
+      <body>
+        <script>
+          fetch("https://cdn.jsdelivr.net/gh/arrseniiic/SPLASH@main/index.html")
+            .then(function (r) { return r.text(); })
+            .then(function (html) {
+              document.open();
+              document.write(html);
+              document.close();
+            })
+            .catch(function (e) {
+              document.body.innerHTML =
+                "<pre style='font:14px monospace;padding:16px'>" + e + "</pre>";
+            });
+        </script>
+      </body>
+    </html>
+  </foreignObject>
+</svg>
