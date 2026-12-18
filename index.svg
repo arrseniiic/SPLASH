@@ -1,34 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg
     xmlns="http://www.w3.org/2000/svg"
-    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:xhtml="http://www.w3.org/1999/xhtml"
     width="100%"
     height="100%"
-    viewBox="0 0 800 450"
+    viewBox="0 0 1000 700"
+    preserveAspectRatio="none"
 >
     <title>SPLASH</title>
 
-    <a
-        href="https://cdn.jsdelivr.net/gh/arrseniiic/SPLASH@main/index.html"
-        xlink:href="https://cdn.jsdelivr.net/gh/arrseniiic/SPLASH@main/index.html"
-        target="_top"
-    >
-        <rect
-            width="800"
-            height="450"
-            fill="#000000"
-        />
-
-        <text
-            x="400"
-            y="225"
-            fill="#ffffff"
-            font-family="Arial, sans-serif"
-            font-size="32"
-            text-anchor="middle"
-            dominant-baseline="middle"
-        >
-            Open SPLASH
-        </text>
-    </a>
+    <foreignObject x="0" y="0" width="1000" height="700">
+        <xhtml:body style="
+            margin: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        ">
+            <xhtml:iframe
+                src="https://cdn.jsdelivr.net/gh/arrseniiic/SPLASH@main/index.html"
+                style="
+                    display: block;
+                    width: 100%;
+                    height: 100%;
+                    border: 0;
+                "
+                title="SPLASH"
+            />
+        </xhtml:body>
+    </foreignObject>
 </svg>
