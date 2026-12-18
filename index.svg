@@ -1,27 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
-  <foreignObject width="100%" height="100%">
-    <html xmlns="http://www.w3.org/1999/xhtml" lang="en">
-      <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>SPLASH</title>
-        <style>html,body{margin:0;height:100%;overflow:hidden}</style>
-      </head>
-      <body>
-        <script>
-          fetch("https://cdn.jsdelivr.net/gh/arrseniiic/SPLASH@main/index.html")
-            .then(function (r) { return r.text(); })
-            .then(function (html) {
-              document.open();
-              document.write(html);
-              document.close();
-            })
-            .catch(function (e) {
-              document.body.innerHTML =
-                "<pre style='font:14px monospace;padding:16px'>" + e + "</pre>";
-            });
-        </script>
-      </body>
-    </html>
-  </foreignObject>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    width="100%"
+    height="100%"
+    viewBox="0 0 800 450"
+>
+    <title>SPLASH</title>
+
+    <a
+        href="https://cdn.jsdelivr.net/gh/arrseniiic/SPLASH@main/index.html"
+        xlink:href="https://cdn.jsdelivr.net/gh/arrseniiic/SPLASH@main/index.html"
+        target="_top"
+    >
+        <rect
+            width="800"
+            height="450"
+            fill="#000000"
+        />
+
+        <text
+            x="400"
+            y="225"
+            fill="#ffffff"
+            font-family="Arial, sans-serif"
+            font-size="32"
+            text-anchor="middle"
+            dominant-baseline="middle"
+        >
+            Open SPLASH
+        </text>
+    </a>
 </svg>
